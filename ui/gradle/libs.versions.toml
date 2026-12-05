@@ -2,11 +2,11 @@
 # Chosen 2026-11-10 from Maven Central / Gradle metadata: latest STABLE Compose Multiplatform and Kotlin,
 # Gradle 9.9.0 (supports JVM 17-27, this PC has JDK 25).
 kotlin = "2.4.21"
-compose = "1.12.2"
-ktor = "3.6.1"
+compose = "1.13.0"
+ktor = "3.6.2"
 coroutines = "1.11.0"
-serialization = "1.12.0"
-agp = "9.5.1"
+serialization = "1.13.0"
+agp = "9.5.3"
 activityCompose = "1.13.0"
 lifecycle = "2.11.0"
 
